@@ -5,6 +5,7 @@ on:
 jobs:
   leer:
     runs-on: ubuntu-latest
+    environment: produccion
     env:
       SECRETO: ${{ secrets.SECRETO_PRUEBA }}
     steps:
